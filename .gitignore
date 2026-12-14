@@ -1,0 +1,7 @@
+# Personal data never leaves your machine
+my/
+*.pdf
+*.aux
+*.log
+*.out
+.env

@@ -1,0 +1,77 @@
+% JobHunter resume skeleton (2-page, Latin Modern, A4). Replace placeholders; keep layout.
+\documentclass[a4paper,10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,left=0.65in,right=0.65in,top=0.7in,bottom=0.6in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\usepackage{array}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\raggedbottom
+
+% Section headings: bold, ruled underneath
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\vspace{-1pt}\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{6pt}
+
+% Education / experience heading: bold org + location, plain role + dates
+\newcommand{\entry}[4]{%
+  \begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{#1} & #2 \\
+    #3 & #4 \\
+  \end{tabular*}\vspace{-2pt}}
+
+\newenvironment{bullets}{%
+  \begin{itemize}[leftmargin=0.27in,label=\textbullet,itemsep=0pt,parsep=0pt,topsep=10pt]}{%
+  \end{itemize}\vspace{-2pt}}
+
+\newcommand{\project}[3]{%
+  \begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{#1} & \textit{#2} \\
+  \end{tabular*}\\[12pt]
+  #3\par\vspace{4pt}}
+
+\begin{document}
+
+%----------------------------------------------------------- HEADER
+\begin{center}
+  {\LARGE\bfseries Your Name}\\[3pt]
+  City, Country $\cdot$ \href{mailto:you@example.com}{you@example.com} $\cdot$ +00 0000000000\\
+  \href{https://linkedin.com/in/your-handle}{linkedin.com/in/your-handle}
+\end{center}
+
+\section*{Education}
+{\entry{University}{City}{Degree, GPA}{Start -- End}}
+
+\section*{Experience}
+{\entry{Current Employer}{City}{Title}{Start -- Present}}
+\begin{bullets}
+  \item Most JD-relevant achievement first: what you built, with which tools, for whom, and the outcome.
+  \item Second achievement.
+\end{bullets}
+
+{\entry{Previous Employer}{City}{Title}{Start -- End}}
+\begin{bullets}
+  \item Achievement.
+\end{bullets}
+
+\section*{Skills}
+{\renewcommand{\arraystretch}{0.93}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.335\textwidth}X@{}}
+Area One: & Skill, Skill, Skill \\
+Area Two: & Skill, Skill, Skill \\
+\end{tabularx}}
+
+\newpage
+\section*{Projects}
+\project{Project Title}{Tech, Tech}{One or two sentences on what it does and your role.}
+
+\section*{Awards \& Certifications}
+\begin{bullets}
+  \item Certification -- Issuer
+\end{bullets}
+
+\end{document}

@@ -1,0 +1,55 @@
+# Copy to my/profile.yaml and fill in. Everything here drives the skills.
+
+candidate:
+  name: "Your Name"
+  current_title: "Consultant"
+  years_experience: 3
+  home_city: "Your City"
+  linkedin: "https://linkedin.com/in/your-handle"
+  portfolio: ""
+
+targets:
+  role_tracks:            # first ones = best fit
+    - ServiceNow Consultant
+    - ServiceNow Developer
+    - AI Engineer
+    - Forward Deployed Engineer
+  best_fit_note: "ServiceNow + AI, ServiceNow + consulting"
+  experience_band: { min: 3, max: 4, stretch_max: 5 }   # stretch only if the company is hiring aggressively
+  min_fit_score: 60        # rows below this are not added by the weekly scan
+  salary_floor: null       # optional; keep real numbers only in my/profile.yaml
+
+locations:
+  preferred: [Delhi/NCR, Pune, Mumbai]
+  remote_ok: true
+  exception_rule: "Other cities only if highly relevant or highly lucrative; say why in Notes"
+
+companies:
+  include_groups: [Fortune 500 India GCCs, Big 4, Global IT services, AI labs]
+  exclude:
+    - staffing agencies
+    - very early startups
+    - poorly regarded firms
+  exclude_role_types: [ITSM-only, CMDB-only]
+  min_company_rating: "B"  # A+, A, B+, B
+
+tailoring:
+  latitude: essence        # strict | essence
+  pages: 2
+  keep_formatting: true
+
+outreach:
+  pocs_per_company: 5
+  min_fit_for_outreach: 50
+  approve_before_send: true
+  caps: { per_day: 20, per_rolling_week: 80 }
+  connection_note: none    # none | template
+
+schedule:
+  timezone: Asia/Kolkata
+  daily_check: "10:46"
+  weekly_scan: { day: Monday, time: "07:42" }
+
+tracker:
+  type: claude_sheet       # claude_sheet | google_sheet | csv
+  url: ""
