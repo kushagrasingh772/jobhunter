@@ -11,9 +11,27 @@ A Claude-powered job hunt. You describe who you are and what you want once; Clau
 
 Nothing is submitted or sent without your approval.
 
-> **Not technical?** Use the no-setup page instead: https://kushagrasingh772.github.io/jobhunter/ . Fill in a short form, copy the instructions it writes, and paste them into Claude. Nothing to install or configure. (Source: `docs/index.html`.)
+## Quick start (no setup): the web page
+
+**Not technical? Use the page: https://kushagrasingh772.github.io/jobhunter/**
+
+1. **Answer 4 short steps**: about you, the roles and cities you want, what to skip, and your pasted resume (about 5 minutes).
+2. **The page writes your "Setup" brief**: your profile, your resume, and the rules Claude should follow (score each job out of 100, never invent experience, keep a tracker, never send anything for you).
+3. **Copy it, click "Open Claude" and paste it**, either into a Claude Project's instructions (best, so every chat remembers you) or as the first message of a new chat.
+4. **Then just chat.** Send the ready-made messages from the page ("Find jobs", "Check a job", "Tailor resume", "Ask for a referral", "Weekly check-in") or paste any job link. Claude searches, scores, tailors your resume and keeps your tracker table.
+
+Good to know:
+- Nothing you type on the page is uploaded. There is no server; answers stay in your browser so you can come back and edit them.
+- You need a Claude account. Turn on **web search** in Claude so it can find new openings; without it, Claude can still check jobs you paste in.
+- The page version doesn't run on its own: there are no scheduled daily checks, weekly scans or LinkedIn automation. Send the "Weekly check-in" message yourself. For the automated version, use the full setup below.
+
+Source: [`docs/index.html`](docs/index.html).
 
 ---
+
+## Full version (automated)
+
+Everything below sets up the automated version: scheduled scans, daily checks, LaTeX resume tailoring and LinkedIn outreach.
 
 ## Prerequisites
 
