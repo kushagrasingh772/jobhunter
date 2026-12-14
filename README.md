@@ -11,6 +11,8 @@ A Claude-powered job hunt. You describe who you are and what you want once; Clau
 
 Nothing is submitted or sent without your approval.
 
+> **Not technical?** Use the no-setup page instead: https://kushagrasingh772.github.io/jobhunter/ . Fill in a short form, copy the instructions it writes, and paste them into Claude. Nothing to install or configure. (Source: `docs/index.html`.)
+
 ---
 
 ## Prerequisites
